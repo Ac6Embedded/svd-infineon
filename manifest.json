@@ -1,20 +1,20 @@
 {
   "vendor": "Infineon",
-  "generated": "2026-11-16",
+  "generated": "2026-11-30",
   "sources": [
     {
       "name": "mtb-pdl-cat1",
       "url": "https://github.com/Infineon/mtb-pdl-cat1",
-      "version": "05e45faaeffd1c706c12125d9a1cedb02a7f733d",
+      "version": "ece35b1a4c2e0fcb972e8d7844a90445dc2fd0ea",
       "license": "mtb-pdl-cat1-LICENSE.txt",
       "files": 17
     },
     {
       "name": "mtb-pdl-cat2",
       "url": "https://github.com/Infineon/mtb-pdl-cat2",
-      "version": "c549fdca5b5adabba9668c98d6e6f1d13bd34666",
+      "version": "1feba2fb1de3feee429a6d461286809dc0ddd4b2",
       "license": "mtb-pdl-cat2-LICENSE.txt",
-      "files": 20
+      "files": 21
     },
     {
       "name": "mtb-xmclib-cat3",
@@ -26,7 +26,7 @@
     {
       "name": "mtb-dsl-pse8xxgp",
       "url": "https://github.com/Infineon/mtb-dsl-pse8xxgp",
-      "version": "a8a3d91201cba6d4644e6b89a0a5a845e2850840",
+      "version": "13aad21afc603f800edcdefe163cc87822d4b745",
       "license": "mtb-dsl-pse8xxgp-LICENSE.txt",
       "files": 1
     },
@@ -147,6 +147,13 @@
     {
       "path": "PSoC4/psoc4100s.svd",
       "device": "psoc4100s",
+      "family": "PSoC4",
+      "source": "mtb-pdl-cat2",
+      "provenance": "pristine"
+    },
+    {
+      "path": "PSoC4/psoc4100sl.svd",
+      "device": "psoc4100sl",
       "family": "PSoC4",
       "source": "mtb-pdl-cat2",
       "provenance": "pristine"
@@ -391,8 +398,8 @@
     }
   ],
   "stats": {
-    "total_files": 50,
-    "total_bytes": 89074836
+    "total_files": 51,
+    "total_bytes": 89475030
   },
   "issues": [
     "mtb-pdl-cat1: devices/COMPONENT_CAT1A/svd/fx3g2.svd failed validation, skipped"
